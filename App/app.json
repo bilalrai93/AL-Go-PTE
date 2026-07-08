@@ -1,0 +1,32 @@
+{
+  "id": "e3a1f4b2-6c7d-4a8e-9f2b-1c3d5e7a9b0c",
+  "name": "Hello World App",
+  "publisher": "Contoso",
+  "version": "1.0.0.0",
+  "brief": "A small sample AL app for Business Central",
+  "description": "A small sample AL app for Business Central that demonstrates a simple table, page and codeunit.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "22.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "13.0",
+  "features": [
+    "TranslationFile"
+  ]
+}

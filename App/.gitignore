@@ -1,0 +1,6 @@
+*.app
+.alcache/
+.altemplates/
+.snapshots/
+.vscode/*.session.json
+rad.json
